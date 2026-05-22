@@ -1,0 +1,540 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    
+  {
+    "heading": "HCF",
+    "questions": [
+      {
+        "questionNo": 1,
+        "question": "Elena is finding the HCF of 48 and 72 using the ladder method.<br>Elena stops here and says the HCF is<br>HCF = 2 × 2 × 2 = 8<br>What mistake did Elena make?",
+        "options": [
+          { "text": "She divided by a non-prime number" },
+          { "text": "She stopped the ladder too early" },
+          { "text": "She divided incorrectly" },
+          { "text": "There is no mistake" }
+        ],
+        "answer": 1,
+        "image": "assests/images/question/1.png"
+      },
+    {
+  "questionNo": 2,
+  "type": "lcm-division",
+  "question": "Complete the ladder and find the HCF of 18 and 27.",
+  "numbers": [18, 27],
+  "steps": [
+    { "divisor": "_", "values": [18, 27] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": [2, 3] }
+  ],
+  "lcm": true,
+  "resultLabel": "HCF",
+  "answer": ["3", "3", "6", "9", "9"]
+},
+{
+  "questionNo": 3,
+  "type": "lcm-division",
+  "question": "Complete the ladder and find the HCF of 14, 28, and 42.",
+  "numbers": [14, 28, 42],
+  "steps": [
+    { "divisor": "_", "values": [14, 28, 42] },
+    { "divisor": "_", "values": ["_", "_", "_"] },
+    { "divisor": null, "values": ["_", "_", "_"] }
+  ],
+  "lcm": true,
+  "resultLabel": "HCF",
+  "answer": ["2", "7",  "7","14", "21", "1", "2", "3", "14"]
+},
+      {
+        "questionNo": 4,
+        "question": "Find the HCF of 96 and 144 using the division method.<br>Also find the quotient in the last step.<br>HCF = ______<br>Quotient = ______",
+        "input": ["", ""],
+        "answer": ["48", "2"]
+      },
+      {
+        "questionNo": 5,
+        "question": "Noah wants to find the greatest number that can divide both 24 and 36 exactly.<br>What number should he choose?",
+        "options": [
+          { "text": "4" },
+          { "text": "6" },
+          { "text": "12" },
+          { "text": "18" }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "LCM",
+    "questions": [
+      {
+        "questionNo": 6,
+        "question": "Olivia is finding the LCM of 4 and 7.<br>She writes:<br>Multiples of 4: 4, 8, 12, 16, 20, 24, 28<br>Multiples of 7: 7, 14, 21, 28<br>Olivia says,<br>“The LCM of 4 and 7 is 24.”<br>Which statement best explains Olivia’s mistake?",
+        "options": [
+          { "text": "24 is a multiple of 4 but not a multiple of 7" },
+          { "text": "She should have stopped at 21" },
+          { "text": "She found the HCF instead of the LCM" },
+          { "text": "There is no mistake in her work" }
+        ],
+        "answer": 0
+      },
+     {
+  "questionNo": 7,
+  "type": "lcm-division",
+  "question": "Complete the ladder and find the LCM of 16 and 20.<br>He writes the following steps but leaves them incomplete.<br>Complete the following:",
+  "numbers": [16, 20],
+  "steps": [
+    { "divisor": "_", "values": [16, 20] },
+    { "divisor": "_", "values": ["_", "_"] },
+    { "divisor": null, "values": ["_", "_"] }
+  ],
+  "lcm": true,
+  "resultLabel": "LCM of 16 and 20",
+  "answer": ["2",  "2","8", "10","4", "5", "80"]
+},
+    {
+  "questionNo": 8,
+  "type": "lcm-division",
+  "question": "Complete the ladder and find the LCM of 9, 12, and 15.<br>He writes the following steps but leaves them incomplete.<br>Complete the following:",
+  "numbers": [9, 12, 15],
+  "steps": [
+    { "divisor": "_", "values": [9, 12, 15] },
+    { "divisor": null, "values": ["_", "_", "_"] }
+  ],
+  "lcm": true,
+  "resultLabel": "LCM of 9, 12, and 15",
+  "answer": ["3", "3", "4", "5", "180"]
+},
+      {
+        "questionNo": 9,
+        "question": "Chloe is trying to find the smallest number that is divisible by both 6 and 10. What number should she choose?",
+        "options": [
+          { "text": "24" },
+          { "text": "30" },
+          { "text": "36" },
+          { "text": "60" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 10,
+        "question": "Two school bells ring every 6 minutes and 9 minutes. If they ring together at 8:00 AM, when will they next ring together?",
+        "options": [
+          { "text": "12 minutes" },
+          { "text": "15 minutes" },
+          { "text": "18 minutes" },
+          { "text": "24 minutes" }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "HCF LCM Mixed",
+    "questions": [
+      {
+        "questionNo": 11,
+        "question": "Michael and Clara saw this problem in their maths workbook:<br>Two numbers are 45 and 60. Their HCF is 15. Find their LCM.<br>Michael says, “The LCM is 180.”<br>Clara says, “The LCM is 210.”<br>Who is correct?",
+        "options": [
+          { "text": "Michael" },
+          { "text": "Clara" },
+          { "text": "Neither Michael nor Clara" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 12,
+        "question": "The HCF of two numbers is 7, and their LCM is 84. If one of the numbers is 21, what is the other number?",
+        "options": [
+          { "text": "14" },
+          { "text": "28" },
+          { "text": "35" },
+          { "text": "42" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 13,
+        "question": "The HCF of two numbers is 6 and their LCM is 144.<br>Which of the following pairs could be the required numbers?",
+        "options": [
+          { "text": "18 and 48" },
+          { "text": "12 and 72" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 14,
+        "question": "A florist has 24 tulips and 36 lilies.<br>She wants to arrange them in the greatest possible number of equal bouquets, such that each bouquet has the same number of both flowers, with no flower left.<br>Greatest number of bouquets = ______<br>Tulips in each bouquet = ______<br>Lilies in each bouquet = ______",
+        "input": ["", "", ""],
+        "answer": ["12", "2", "3"]
+      },
+      {
+        "questionNo": 15,
+        "question": "A row of wooden blocks, each 14 cm long, is placed next to a row of toy tracks, each 21 cm long.<br>What is the smallest number of wooden blocks and toy tracks that would make both rows equal in length?<br>How long would the row be?<br>Wooden blocks = ______<br>Toy tracks = ______<br>The row will be ______ cm long.",
+        "input": ["", "", ""],
+        "answer": ["3", "2", "42"]
+      }
+    ]
+  },
+  {
+    "heading": "Fractions",
+    "questions": [
+      {
+        "questionNo": 16,
+        "question": "What fraction is not green?",
+        "options": [
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "2",
+                  "denominator": "8"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "3",
+                  "denominator": "8"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "2",
+                  "denominator": "3"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "3",
+                  "denominator": "4"
+                }
+              }
+            ]
+          }
+        ],
+        "answer": 3,
+        "image": "assests/images/question/10.png"
+      },
+      {
+        "questionNo": 17,
+        "question": [
+          {
+            "fraction": {
+              "numerator": "4",
+              "denominator": "6"
+            }
+          },
+          " in words is:"
+        ],
+        "options": [
+          { "text": "four-sixths" },
+          { "text": "four-halves" },
+          { "text": "six-fourths" },
+          { "text": "four-thirds" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 18,
+        "question": "Write the improper fraction.",
+        "options": [
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "14",
+                  "denominator": "2"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "13",
+                  "denominator": "7"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "7",
+                  "denominator": "18"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "18",
+                  "denominator": "7"
+                }
+              }
+            ]
+          }
+        ],
+        "answer": 3,
+        "image": "assests/images/question/11.png"
+      },
+      {
+        "questionNo": 19,
+        "question": "Which of the following shows a unit fraction?",
+        "options": [
+          { "text": "Z" },
+          { "text": "X" },
+          { "text": "Only X and Z" },
+          { "text": "All of these" }
+        ],
+        "answer": 1,
+        "image": "assests/images/question/12.png"
+      },
+      {
+        "questionNo": 20,
+        "question": "Write the fraction shown below.",
+        "options": [
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "11",
+                  "denominator": "4"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "11",
+                  "denominator": "3"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "11",
+                  "denominator": "2"
+                }
+              }
+            ]
+          },
+          {
+            "textParts": [
+              {
+                "fraction": {
+                  "numerator": "11",
+                  "denominator": "10"
+                }
+              }
+            ]
+          }
+        ],
+        "answer": 0,
+        "image": "assests/images/question/13.png"
+      }
+    ]
+  },
+  {
+    "heading": "Word Problems on Fractions",
+    "questions": [
+     {
+    "questionNo": 21,
+    "question": [
+      "A container holds 10 liters of juice. ",
+      {
+        "fraction": {
+          "numerator": "3",
+          "denominator": "5"
+        }
+      },
+      " is used at a party. The rest is stored evenly into 5 bottles. If one bottle spills half of its juice, how much juice is remaining in the bottles?"
+    ],
+    "options": [
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "whole": "2",
+              "numerator": "3",
+              "denominator": "5"
+            }
+          },
+          "&nbsp;L"
+        ]
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "whole": "3",
+              "numerator": "3",
+              "denominator": "5"
+            }
+          },
+          "&nbsp;L"
+        ]
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "whole": "2",
+              "numerator": "1",
+              "denominator": "2"
+            }
+          },
+          "&nbsp;L"
+        ]
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "whole": "3",
+              "numerator": "2",
+              "denominator": "5"
+            }
+          },
+          "&nbsp;L"
+        ]
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Mia has 6 meters of fabric. She uses ",
+      {
+        "fraction": {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      },
+      " of it for sewing. The leftover is kept equally into 3 bags. She takes half from one bag for a cushion. How much did she use for the cushion?"
+    ],
+    "options": [
+      {
+        "text": "1&nbsp;m"
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "numerator": "1",
+              "denominator": "2"
+            }
+          },
+          "&nbsp;m"
+        ]
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "numerator": "1",
+              "denominator": "3"
+            }
+          },
+          "&nbsp;m"
+        ]
+      },
+      {
+        "textParts": [
+          {
+            "fraction": {
+              "numerator": "3",
+              "denominator": "4"
+            }
+          },
+          "&nbsp;m"
+        ]
+      }
+    ],
+    "answer": 2
+  },
+      {
+        "questionNo": 23,
+        "question": "Sarah had three-fourths of a cake. She wanted to give equal portions to her classmates, giving each one one-eighth of a cake. How many classmates got cake?",
+        "options": [
+          { "text": "2" },
+          { "text": "3" },
+          { "text": "4" },
+          { "text": "6" }
+        ],
+        "answer": 3
+      },
+      {
+        "questionNo": 24,
+        "question": "A rope is five-sixths of a meter long. If each jump rope requires one-third of a meter, how many full jump ropes can be made?",
+        "options": [
+          { "text": "0" },
+          { "text": "1" },
+          { "text": "2" },
+          { "text": "3" }
+        ],
+        "answer": 2
+      },
+      {
+    "questionNo": 25,
+    "question": [
+      "A restaurant prepared ",
+      {
+        "fraction": {
+          "whole": "7",
+          "numerator": "1",
+          "denominator": "2"
+        }
+      },
+      " kg of dough. Half was used for pizza, ",
+      {
+        "fraction": {
+          "numerator": "1",
+          "denominator": "3"
+        }
+      },
+      " of the leftover for rolls, and the rest saved. How much dough was saved?"
+    ],
+    "options": [
+      {
+        "text": "1kg"
+      },
+      {
+        "text": "2 and a half kg"
+      },
+      {
+        "text": "2kg"
+      },
+      {
+        "text": "3kg"
+      }
+    ],
+    "answer": 1
+  }
+    ]
+  }
+
+  ]
+}
